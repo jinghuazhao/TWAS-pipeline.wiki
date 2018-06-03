@@ -6,6 +6,8 @@ The following topics are available from here,
 
 * [Building reference panel](https://github.com/jinghuazhao/TWAS-pipeline/wiki/Building-reference-panel)
 
+* [TWAS using GTEx](https://github.com/jinghuazhao/TWAS-pipeline/wiki/TWAS-using-GTEx)
+
 * [Epigenomewide association](https://github.com/jinghuazhao/TWAS-pipeline/wiki/Epigenomewide-association)
 
 * [FUSION pipeline](https://github.com/jinghuazhao/TWAS-pipeline/wiki/FUSION-pipeline)
