@@ -1,10 +1,12 @@
 The following topics are available from here,
 
-* [AN EXAMPLE ON BODY BONE MINERAL DENSITY](https://github.com/jinghuazhao/TWAS-pipeline/wiki/AN-EXAMPLE-ON-BODY-BONE-MINERAL-DENSITY)
-* [BUILDING REFERENCE PANEL](https://github.com/jinghuazhao/TWAS-pipeline/wiki/BUILDING-REFERENCE-PANEL)
+* [An example on body bone mineral density](https://github.com/jinghuazhao/TWAS-pipeline/wiki/An-example-on-body-bone-mineral-density)
 
-* [AN EXPOSITION WITH GIANT DATA](https://github.com/jinghuazhao/TWAS-pipeline/wiki/AN-EXPOSITION-WITH-GIANT-DATA)
+* [An exposition with GIANT data](https://github.com/jinghuazhao/TWAS-pipeline/wiki/An-exposition-with-GIANT-data)
 
-* [EPIGENOMEWIDE ASSOCIATION](https://github.com/jinghuazhao/TWAS-pipeline/wiki/EPIGENOMEWIDE-ASSOCIATION)
+* [Building reference panel](https://github.com/jinghuazhao/TWAS-pipeline/wiki/Building-reference-panel)
+
+* [Epigenomewide association](https://github.com/jinghuazhao/TWAS-pipeline/wiki/Epigenomewide-association)
 
 * [FUSION pipeline](https://github.com/jinghuazhao/TWAS-pipeline/wiki/FUSION-pipeline)
+
