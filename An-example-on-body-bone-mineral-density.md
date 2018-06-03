@@ -1,4 +1,4 @@
-An example is provided on a recent study of body bone mineral density (TBBMD). The relevant files all have prefix bmd- and some are listed as follows,
+[An example](https://github.com/jinghuazhao/TWAS-pipeline/tree/master/TBBMD) is provided on a recent study of body bone mineral density (TBBMD). The relevant files all have prefix bmd- and some are listed as follows,
 
  Files             |        Description
 -------------------|-------------------
