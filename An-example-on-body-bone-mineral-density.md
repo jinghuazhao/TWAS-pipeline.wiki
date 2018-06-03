@@ -1,1 +1,0 @@
-An example on body bone mineral density
