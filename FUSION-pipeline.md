@@ -1,5 +1,3 @@
-### FUSION pipeline
-
 This follows Mancuso N, et al. (2017) to use [FUSION](http://gusevlab.org/projects/fusion/) for gene expressioin analysis, 
 whose associate software available from https://github.com/gusevlab/fusion_twas.
 
